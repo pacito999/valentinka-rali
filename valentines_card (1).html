@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8" />
+<title>Валентинка за Рали</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #ffe6ea;
+    padding-top: 80px;
+  }
+  .card {
+    background: white;
+    padding: 40px;
+    display: inline-block;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  button {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .yes { background: #ff4d6d; color: white; }
+  .no { background: #999; color: white; }
+  #message { margin-top: 30px; font-size: 26px; color: #ff4d6d; font-weight: bold; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Ще бъдеш ли моя Валентинка, Рали?</h1>
+    <button class="yes" onclick="showLove()">Да</button>
+    <button class="no" onclick="hideLove()">Не</button>
+    <div id="message"></div>
+  </div>
+
+  <script>
+    function showLove() {
+      document.getElementById('message').innerText = 'Обичам те';
+    }
+    function hideLove() {
+      document.getElementById('message').innerText = '';
+    }
+  </script>
+</body>
+</html>
